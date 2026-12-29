@@ -1,0 +1,12 @@
+﻿[package]
+name = "itch5"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Zero-copy Rust reader for Nasdaq TotalView-ITCH 5.0 messages"
+repository = "https://github.com/bookwright-dev/itch5"
+homepage = "https://bookwright.plainrails.cloud/"
+keywords = ["itch", "nasdaq", "orderbook", "market-data", "finance"]
+categories = ["parsing", "finance"]
+
+[dependencies]
